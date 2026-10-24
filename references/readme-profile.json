@@ -1,0 +1,84 @@
+{
+  "skill_description": "XXD Panel 070｜Impasto Cozy Island: distils the key subject, pose and relationship of a photo into a small or mid-sized hand-drawn figure set in a large field of bright warm white — clear but slightly imperfect hand-drawn outlines with bright opaque or translucent gouache, watercolour and pastel colour with light grain and speckle, plus only a few quiet extras such as colour dots, fine grids, soft halos or tiny geometric marks; colours are the brightest hues of the photo lifted into sky blue, lake teal, fresh green, warm yellow, coral and peach, with a short title plus a tiny caption, number or note in small typewriter-style editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-070 or asks for bright gouache miniature, cheerful hand-drawn editorial or warm-white publication-style illustration from a photo.",
+  "short_description": "厚涂治愈岛：把照片里的主体画成暖白留白中一座明亮的小岛，配打字机式小字",
+  "zh-CN": {
+    "name": "厚涂治愈岛",
+    "tagline": "把照片里的主体画成一座小小的明亮岛屿，安放在大片暖白里。",
+    "look": "主体被缩成小尺寸或中等尺寸，像一座小岛停在大片明亮的暖白中，身份和姿态仍然清楚。它由清晰但略带手作误差的描边勾出，里面是水粉、水彩、粉彩混着少量油画笔触的明亮色块，带轻微颗粒、喷点和叠色。周围只点缀几颗色点、细网格、柔和光晕或小几何标记。颜色取照片里最亮的那几种，提成天空蓝、湖水青、嫩绿、暖黄、珊瑚橙、桃粉；一个简短标题配一两行小注释或编号，用纤细、略带印字偏差的打字机式字体。",
+    "traits": ["手绘描边", "明亮厚涂／半透明色块", "微缩主体", "鲜活取色", "暖白留白", "打字机式编辑字体"],
+    "good": [
+      "能独立成立的单一主体：一栋小房子、一只小狗、一辆复古车、一盆植物",
+      "一组关系紧密的元素：秋千和孩子、灯塔和小船、桌上的茶具",
+      "颜色明快的旅行照片：彩色街屋、海边、遮阳伞下的咖啡座"
+    ],
+    "poor": [
+      "需要完整场景才能讲清楚的照片：城市全景、热闹集市、多人合影",
+      "灰暗、低沉或复古泛黄的色调，提亮后会偏离原意",
+      "想要厚重油画、粗黑轮廓、光滑矢量、3D 渲染或卡通效果的需求"
+    ]
+  },
+  "en": {
+    "name": "Impasto Cozy Island",
+    "tagline": "Paints the subject of your photo as a small, bright island resting in a wide field of warm white.",
+    "look": "The subject is shrunk to a small or medium size and sits like an island in a broad field of bright warm white, with its identity and pose still clear. It is outlined in clean but slightly handmade lines and filled with bright patches of gouache, watercolour and pastel mixed with a little oil-like brushwork, with light grain, speckle and layered colour. Around it there are only a few colour dots, a fine grid, a soft halo or tiny geometric marks. Colours are the brightest in the photo, lifted into sky blue, lake teal, fresh green, warm yellow, coral and peach, and a short title comes with a line or two of tiny notes or a number in thin, slightly misprinted typewriter-style type.",
+    "traits": ["Hand-drawn outline", "Bright opaque and translucent colour", "Miniature subject", "Lively colour", "Warm-white space", "Typewriter editorial type"],
+    "good": [
+      "A single subject that stands on its own: a small house, a puppy, a vintage car, a potted plant",
+      "A tight group of related things: a child on a swing, a lighthouse and a boat, a tea set on a table",
+      "Cheerful, colourful travel photos: painted terraced houses, a seaside, a café under parasols"
+    ],
+    "poor": [
+      "Photos that need the whole scene to make sense: city panoramas, busy markets, large group shots",
+      "Dark, gloomy or yellowed vintage tones, which drift from the original once brightened",
+      "Requests for heavy oil painting, thick black outlines, smooth vectors, 3D rendering or cartoons"
+    ]
+  },
+  "ja": {
+    "name": "厚塗り癒しの島",
+    "tagline": "写真の主役を、温かな白の広がりに浮かぶ小さく明るい島として描きます。",
+    "look": "主役は小さめか中くらいの大きさに縮められ、明るい温かな白の中に島のように置かれますが、何であるかと姿勢ははっきりわかります。輪郭ははっきりしつつ少し手仕事の揺らぎがある線で、中は不透明水彩、水彩、パステルに少しの油彩風の筆致を混ぜた明るい色面で、軽い粒子や飛沫、色の重なりが見えます。まわりには色の点、細いグリッド、柔らかな光の輪、小さな幾何学の印が少しあるだけです。色は写真でいちばん明るい色を、空色、湖の青緑、若草色、暖かい黄、コーラル、ピーチへ引き上げ、短いタイトルに一、二行の小さな注記や番号を、細く少し印字のずれたタイプライター風書体で添えます。",
+    "traits": ["手描きの輪郭線", "明るい厚塗りと透明色面", "小さな主役", "生き生きした色", "温かな白の余白", "タイプライター風の書体"],
+    "good": [
+      "それだけで成り立つ一つの主役：小さな家、子犬、クラシックカー、鉢植え",
+      "関係の近いひとまとまり：ブランコと子ども、灯台と小舟、テーブルの茶器",
+      "色の明るい旅の写真：カラフルな街並み、海辺、パラソルの下のカフェ"
+    ],
+    "poor": [
+      "場面全体がないと伝わらない写真：都市の全景、にぎやかな市場、大人数の集合写真",
+      "暗く沈んだ色や黄ばんだレトロ調（明るくすると本来の意図からずれます）",
+      "重い油絵、太い黒の輪郭、なめらかなベクター、3D レンダリング、漫画を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "임파스토 힐링 섬",
+    "tagline": "사진 속 주인공을 넓은 따뜻한 흰 바탕 위에 떠 있는 작고 밝은 섬처럼 그립니다.",
+    "look": "주인공은 작거나 중간 크기로 줄어들어 밝고 따뜻한 흰 바탕 속에 섬처럼 놓이지만, 무엇인지와 자세는 분명합니다. 윤곽은 또렷하면서 손으로 그린 흔들림이 조금 있는 선이고, 안은 과슈, 수채, 파스텔에 유화 같은 붓질을 조금 섞은 밝은 색면으로 가벼운 입자, 흩뿌린 점, 색 겹침이 보입니다. 주변에는 색 점 몇 개, 가는 격자, 부드러운 빛무리, 작은 기하 표시 정도만 있습니다. 색은 사진에서 가장 밝은 색을 하늘색, 호수 청록, 연두, 따뜻한 노랑, 코랄, 피치로 끌어올리고, 짧은 제목과 한두 줄의 작은 메모나 번호를 가늘고 살짝 인쇄가 어긋난 타자기풍 서체로 붙입니다.",
+    "traits": ["손그림 윤곽", "밝은 두꺼운 칠과 반투명 색면", "작은 주인공", "생기 있는 색", "따뜻한 흰 여백", "타자기풍 편집 서체"],
+    "good": [
+      "혼자서도 성립하는 단일 주인공: 작은 집, 강아지, 클래식카, 화분",
+      "관계가 가까운 한 묶음: 그네 탄 아이, 등대와 작은 배, 탁자 위 다기",
+      "색이 밝은 여행 사진: 알록달록한 거리 주택, 바닷가, 파라솔 아래 카페"
+    ],
+    "poor": [
+      "장면 전체가 있어야 이해되는 사진: 도시 전경, 북적이는 시장, 단체 사진",
+      "어둡고 가라앉은 색이나 누렇게 바랜 레트로 톤(밝게 바꾸면 원래 의도에서 벗어납니다)",
+      "무거운 유화, 굵은 검은 윤곽, 매끈한 벡터, 3D 렌더링, 만화를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "جزيرة مريحة بطلاء سميك",
+    "tagline": "يرسم العنصر الرئيسي في صورتك جزيرةً صغيرة مشرقة تستقر وسط مساحة واسعة من الأبيض الدافئ.",
+    "look": "يُصغَّر العنصر إلى حجم صغير أو متوسط ويستقر كجزيرة في مساحة واسعة من الأبيض الدافئ المشرق، مع بقاء هويته ووضعيته واضحتين. تُحدَّد معالمه بخطوط واضحة فيها أثر اليد قليلاً، ويُملأ بمساحات مشرقة من الغواش والألوان المائية والباستيل مع قليل من ضربات تشبه الألوان الزيتية، فيها حبيبات خفيفة ورذاذ وطبقات لونية. لا يحيط به إلا بضع نقاط لونية أو شبكة رفيعة أو هالة ناعمة أو علامات هندسية صغيرة. الألوان هي أكثر ألوان الصورة إشراقاً، مرفوعة إلى أزرق السماء وفيروزي البحيرة والأخضر الطري والأصفر الدافئ والمرجاني والخوخي، ويرافقها عنوان قصير وسطر أو سطران من ملاحظات صغيرة أو رقم بحرف رفيع يشبه الآلة الكاتبة مع انحرافات طباعية خفيفة.",
+    "traits": ["خط محيطي يدوي", "ألوان سميكة وشفافة مشرقة", "عنصر مصغّر", "ألوان حيّة", "فراغ أبيض دافئ", "حرف تحريري كالآلة الكاتبة"],
+    "good": [
+      "عنصر واحد قائم بذاته: بيت صغير، جرو، سيارة كلاسيكية، نبتة في أصيص",
+      "مجموعة متقاربة من العناصر المترابطة: طفل على أرجوحة، منارة وقارب، طقم شاي على طاولة",
+      "صور سفر مبهجة الألوان: بيوت ملوّنة متلاصقة، شاطئ، مقهى تحت المظلات"
+    ],
+    "poor": [
+      "صور لا تُفهم إلا بالمشهد كاملاً: بانوراما المدن، الأسواق المزدحمة، صور المجموعات الكبيرة",
+      "درجات قاتمة أو كئيبة أو صفراء عتيقة، تبتعد عن الأصل بعد رفع إشراقها",
+      "طلب لوحة زيتية كثيفة أو خطوط سوداء سميكة أو رسم متجهي أملس أو تصيير ثلاثي الأبعاد أو رسوم كرتونية"
+    ]
+  }
+}
