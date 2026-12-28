@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 070｜Impasto Cozy Island: distils the key subject, pose and relationship of a photo into a small or mid-sized hand-drawn figure set in a large field of bright warm white — clear but slightly imperfect hand-drawn outlines with bright opaque or translucent gouache, watercolour and pastel colour with light grain and speckle, plus only a few quiet extras such as colour dots, fine grids, soft halos or tiny geometric marks; colours are the brightest hues of the photo lifted into sky blue, lake teal, fresh green, warm yellow, coral and peach, with a short title plus a tiny caption, number or note in small typewriter-style editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-070 or asks for bright gouache miniature, cheerful hand-drawn editorial or warm-white publication-style illustration from a photo.",
-  "short_description": "厚涂治愈岛：把照片里的主体画成暖白留白中一座明亮的小岛，配打字机式小字",
+  "short_description": "亮彩宽刷痕·水粉厚涂·手工小画片：把照片里的主体画成暖白留白中一座明亮的小岛，配打字机式小字",
   "zh-CN": {
-    "name": "厚涂治愈岛",
+    "name": "亮彩宽刷痕·水粉厚涂·手工小画片",
+    "old_name": "厚涂治愈岛",
+    "open": "原图底色再暗再满，成品都会退成大片暖白。宽笔刷在主体旁边扫出几抹亮色，空白处还散着小字和涂鸦。",
+    "points": [
+      {
+        "title": "标语长出了雪山和星球",
+        "text": "「MOON & MARS」原本只是句广告字，到了穿厚棉服举着双臂的那张，字旁边添了月亮和土星，身后还画出绿蓝雪山。星球和雪山顺着口号搭了腔，冷硬的广告词读着就俏皮了。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "粉红大花跨出了杯口",
+        "text": "蓝天冰抹茶那张，杯身和冰块画得很齐整，几道松垮的粉红粗线却绕成大花压在杯子上，花瓣还蹿出了杯口。这朵花直接盖在杯身正面，端正的饮品照就像被随手涂过。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "别对着原图平均取色，先挑出最亮的一两抹色，把明度拉高，再在白底上扫成宽刷痕，局部用鹅黄或桃粉做点睛。最后斜着排上打字机小字，暗图也能画得晴朗。",
+    "trick_prompt": "暖白底水粉粉彩插画，只提原图鲜亮色并拉高明度，背景用晴蓝嫩绿宽笔干刷，局部用鹅黄桃粉点睛，空处斜排打字机短句与涂鸦。",
+    "when": "黑影比较重，或者带着硬朗广告字的照片：一杯冰饮、一张黑白人像、一件户外外套。",
     "tagline": "把照片里的主体画成一座小小的明亮岛屿，安放在大片暖白里。",
     "look": "主体被缩成小尺寸或中等尺寸，像一座小岛停在大片明亮的暖白中，身份和姿态仍然清楚。它由清晰但略带手作误差的描边勾出，里面是水粉、水彩、粉彩混着少量油画笔触的明亮色块，带轻微颗粒、喷点和叠色。周围只点缀几颗色点、细网格、柔和光晕或小几何标记。颜色取照片里最亮的那几种，提成天空蓝、湖水青、嫩绿、暖黄、珊瑚橙、桃粉；一个简短标题配一两行小注释或编号，用纤细、略带印字偏差的打字机式字体。",
     "traits": ["手绘描边", "明亮厚涂／半透明色块", "微缩主体", "鲜活取色", "暖白留白", "打字机式编辑字体"],
