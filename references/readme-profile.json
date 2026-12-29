@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 070｜Impasto Cozy Island: distils the key subject, pose and relationship of a photo into a small or mid-sized hand-drawn figure set in a large field of bright warm white — clear but slightly imperfect hand-drawn outlines with bright opaque or translucent gouache, watercolour and pastel colour with light grain and speckle, plus only a few quiet extras such as colour dots, fine grids, soft halos or tiny geometric marks; colours are the brightest hues of the photo lifted into sky blue, lake teal, fresh green, warm yellow, coral and peach, with a short title plus a tiny caption, number or note in small typewriter-style editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-070 or asks for bright gouache miniature, cheerful hand-drawn editorial or warm-white publication-style illustration from a photo.",
+  "skill_description": "XXD Panel 070｜Bright Wide Strokes · Gouache Impasto · Handmade Art Card: distils the key subject, pose and relationship of a photo into a small or mid-sized hand-drawn figure set in a large field of bright warm white — clear but slightly imperfect hand-drawn outlines with bright opaque or translucent gouache, watercolour and pastel colour with light grain and speckle, plus only a few quiet extras such as colour dots, fine grids, soft halos or tiny geometric marks; colours are the brightest hues of the photo lifted into sky blue, lake teal, fresh green, warm yellow, coral and peach, with a short title plus a tiny caption, number or note in small typewriter-style editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-070 or asks for bright gouache miniature, cheerful hand-drawn editorial or warm-white publication-style illustration from a photo.",
   "short_description": "亮彩宽刷痕·水粉厚涂·手工小画片：把照片里的主体画成暖白留白中一座明亮的小岛，配打字机式小字",
   "zh-CN": {
     "name": "亮彩宽刷痕·水粉厚涂·手工小画片",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Impasto Cozy Island",
+    "name": "Bright Wide Strokes · Gouache Impasto · Handmade Art Card",
+    "old_name": "Impasto Cozy Island",
+    "open": "No matter how dark or crowded the original background is, it gives way to a wide field of warm white in the finished piece. A few bright, wide strokes sweep beside the subject, with small text and doodles scattered in the open space.",
+    "points": [
+      {
+        "title": "The slogan grows snowy peaks, a moon, and Saturn",
+        "text": "In the shot of the person in a thick padded jacket with both arms raised, “MOON & MARS” starts out as plain ad copy. In the finished piece, a moon and Saturn appear beside the lettering, and green-and-blue snowy mountains rise behind the figure. The moon, Saturn, and peaks chime in with the slogan, turning cold, hard ad copy into something playful.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "A big pink flower loops past the rim",
+        "text": "In the iced matcha shot against the blue sky, the cup and ice cubes are drawn neatly. Right over the cup, a few thick, loose pink lines loop into a big flower, with the top petals shooting past the rim. Putting the flower straight across the front of the cup makes the tidy drink shot feel casually doodled over.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "Do not average the original photo's colours. Pick out the brightest hue or two, lift their brightness, and sweep them across a white ground in wide strokes, using pale yellow or peach pink for small accents. Finish with small typewriter text set at an angle, and even a dark photo turns sunny.",
+    "trick_prompt": "Gouache impasto and pastel illustration on a warm-white ground, taking only the brightest colours from the source photo and lifting their brightness, wide dry-brush strokes of sky blue and fresh green in the background, small pale yellow and peach pink accents, and a short angled typewriter phrase with doodles in the empty space.",
+    "when": "Photos with heavy shadows or stark ad copy: an iced drink, a black-and-white portrait, or an outdoor jacket.",
     "tagline": "Paints the subject of your photo as a small, bright island resting in a wide field of warm white.",
     "look": "The subject is shrunk to a small or medium size and sits like an island in a broad field of bright warm white, with its identity and pose still clear. It is outlined in clean but slightly handmade lines and filled with bright patches of gouache, watercolour and pastel mixed with a little oil-like brushwork, with light grain, speckle and layered colour. Around it there are only a few colour dots, a fine grid, a soft halo or tiny geometric marks. Colours are the brightest in the photo, lifted into sky blue, lake teal, fresh green, warm yellow, coral and peach, and a short title comes with a line or two of tiny notes or a number in thin, slightly misprinted typewriter-style type.",
     "traits": ["Hand-drawn outline", "Bright opaque and translucent colour", "Miniature subject", "Lively colour", "Warm-white space", "Typewriter editorial type"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "厚塗り癒しの島",
-    "tagline": "写真の主役を、温かな白の広がりに浮かぶ小さく明るい島として描きます。",
+    "name": "鮮やかな太い筆あと・ガッシュの厚塗り・手描きのミニカード",
+    "old_name": "厚塗り癒しの島",
+    "open": "元の写真の背景がどんなに暗くても、画面いっぱいに詰まっていても、出来上がりでは背景がすっと抜け、広いウォームホワイトの余白になります。主役のそばに鮮やかな太い筆あとがさっと入り、空いたところには小さな文字や落書きが散っています。",
+    "points": [
+      {
+        "title": "コピーから生えた雪山と月・土星",
+        "text": "厚手の中綿ジャケットを着て両腕を上げた人が写った1枚では、もともと「MOON & MARS」はただの広告の言葉でした。出来上がりでは、その文字のそばに月と土星が描き加えられ、背後には緑と青の雪山も広がっています。月や土星、雪山がコピーに応えているので、冷たく硬い広告の言葉もどこかお茶目に読めます。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "カップの縁を越えるピンクの大きな花",
+        "text": "青い空を背景にしたアイス抹茶の1枚では、カップと氷がきっちり整えて描かれています。そこに、ゆるく太いピンクの線が何本かぐるっと回って大きな花になり、花びらはカップの縁から上に飛び出しています。花を正面にそのまま重ねているおかげで、きちんとしたドリンク写真が、まるで誰かにさらっと落書きされたように見えます。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "元の写真から平均的な色抽出をするのではなく、いちばん明るい1〜2色だけを拾って明度をぐっと上げます。それをウォームホワイトの地に太い筆あとを残すようにさっと広げ、所々に淡い黄色やピーチピンクを差し色として置きます。仕上げにタイプライター風の小さな文字を斜めに添えると、暗い写真でもからっと晴れやかに仕上がります。",
+    "trick_prompt": "ウォームホワイトの地にガッシュの厚塗りとパステルで描くイラスト。元の写真から鮮やかな色だけを選んで明度を高め、背景に澄んだ空色と若草色の太い筆あとをドライブラシで入れる。所々に淡い黄色とピーチピンクの差し色を加え、余白にはタイプライター風の短い文章と落書きを斜めに配置する。",
+    "when": "暗い影が重い写真や、硬い広告の言葉が入った写真に向いています。たとえばアイスドリンク1杯、モノクロの人物写真1枚、アウトドアジャケット1着です。",
+    "tagline": "写真の主役を小さく明るい島として描き、広いウォームホワイトの余白にそっと置きます。",
     "look": "主役は小さめか中くらいの大きさに縮められ、明るい温かな白の中に島のように置かれますが、何であるかと姿勢ははっきりわかります。輪郭ははっきりしつつ少し手仕事の揺らぎがある線で、中は不透明水彩、水彩、パステルに少しの油彩風の筆致を混ぜた明るい色面で、軽い粒子や飛沫、色の重なりが見えます。まわりには色の点、細いグリッド、柔らかな光の輪、小さな幾何学の印が少しあるだけです。色は写真でいちばん明るい色を、空色、湖の青緑、若草色、暖かい黄、コーラル、ピーチへ引き上げ、短いタイトルに一、二行の小さな注記や番号を、細く少し印字のずれたタイプライター風書体で添えます。",
-    "traits": ["手描きの輪郭線", "明るい厚塗りと透明色面", "小さな主役", "生き生きした色", "温かな白の余白", "タイプライター風の書体"],
+    "traits": ["手描きの輪郭線", "明るい厚塗りと半透明の色面", "ミニチュアサイズの主役", "鮮やかな色選び", "ウォームホワイトの余白", "タイプライター風のエディトリアル書体"],
     "good": [
       "それだけで成り立つ一つの主役：小さな家、子犬、クラシックカー、鉢植え",
       "関係の近いひとまとまり：ブランコと子ども、灯台と小舟、テーブルの茶器",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "임파스토 힐링 섬",
-    "tagline": "사진 속 주인공을 넓은 따뜻한 흰 바탕 위에 떠 있는 작고 밝은 섬처럼 그립니다.",
+    "name": "밝은 색 넓은 붓자국 · 과슈 임파스토 · 손그림 카드",
+    "old_name": "임파스토 힐링 섬",
+    "open": "원본 사진 배경이 아무리 어둡고 꽉 차 있어도, 그림으로 나오면 넓은 웜 화이트 여백이 돼요. 피사체 옆에는 넓은 붓으로 밝은 색을 몇 번 쓸어 넣고, 빈 곳에는 작은 글씨와 낙서를 흩뿌려 놔요.",
+    "points": [
+      {
+        "title": "슬로건에서 자라난 설산과 행성",
+        "text": "두꺼운 패딩을 입고 두 팔을 든 사람 그림이에요. 원래 사진에서 'MOON & MARS'는 그냥 광고 문구였는데, 그림에서는 그 글자 옆에 달과 토성을 더하고 등 뒤로 초록빛, 파란빛 설산까지 그려 넣었어요. 행성과 설산이 슬로건에 맞장구를 치니까 차갑고 딱딱하던 광고 문구가 장난스럽게 읽혀요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "컵 입구를 넘은 커다란 분홍 꽃",
+        "text": "파란 하늘 배경의 아이스 말차 쪽이에요. 컵과 얼음은 반듯하게 그려 놓았는데, 느슨하고 굵은 분홍색 선 몇 줄이 커다란 꽃 모양으로 컵 위에 얹혀 있고 꽃잎은 컵 입구 밖으로 쑥 튀어나와 있어요. 이 꽃이 컵 정면을 그대로 덮고 있어서, 단정한 음료 그림에 누군가 쓱 낙서해 둔 것 같아요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "원본 사진에서 평균색을 뽑지 말고, 가장 밝은 색 한두 가지만 골라 명도를 끌어올린 뒤 흰 바탕에 넓은 붓자국으로 쓸어 주세요. 곳곳에 연노랑이나 피치 핑크로 포인트를 주고, 마지막으로 타자기풍 작은 글씨를 비스듬히 얹으면 어두운 사진도 맑고 환하게 바뀌어요.",
+    "trick_prompt": "웜 화이트 바탕 과슈·파스텔 일러스트, 원본 사진의 선명하고 밝은 색만 골라 명도를 높임, 배경에 맑은 하늘색과 연두색의 넓은 붓자국을 드라이 브러시로 남김, 곳곳에 연노랑과 피치 핑크 포인트, 빈 곳에 타자기풍 짧은 문구와 낙서를 비스듬히 배치",
+    "when": "어두운 그림자가 짙거나 딱딱한 광고 문구가 들어간 사진에 잘 어울려요. 예를 들면 아이스 음료 한 잔, 흑백 인물 사진, 아웃도어 재킷 한 벌 같은 경우예요.",
+    "tagline": "사진 속 피사체를 넓은 웜 화이트 여백 속에 놓인 작고 밝은 섬처럼 그립니다.",
     "look": "주인공은 작거나 중간 크기로 줄어들어 밝고 따뜻한 흰 바탕 속에 섬처럼 놓이지만, 무엇인지와 자세는 분명합니다. 윤곽은 또렷하면서 손으로 그린 흔들림이 조금 있는 선이고, 안은 과슈, 수채, 파스텔에 유화 같은 붓질을 조금 섞은 밝은 색면으로 가벼운 입자, 흩뿌린 점, 색 겹침이 보입니다. 주변에는 색 점 몇 개, 가는 격자, 부드러운 빛무리, 작은 기하 표시 정도만 있습니다. 색은 사진에서 가장 밝은 색을 하늘색, 호수 청록, 연두, 따뜻한 노랑, 코랄, 피치로 끌어올리고, 짧은 제목과 한두 줄의 작은 메모나 번호를 가늘고 살짝 인쇄가 어긋난 타자기풍 서체로 붙입니다.",
-    "traits": ["손그림 윤곽", "밝은 두꺼운 칠과 반투명 색면", "작은 주인공", "생기 있는 색", "따뜻한 흰 여백", "타자기풍 편집 서체"],
+    "traits": ["손그림 외곽선", "밝은 임파스토·반투명 색면", "작게 축소된 피사체", "생생한 색 추출", "웜 화이트 여백", "타자기풍 편집 서체"],
     "good": [
       "혼자서도 성립하는 단일 주인공: 작은 집, 강아지, 클래식카, 화분",
       "관계가 가까운 한 묶음: 그네 탄 아이, 등대와 작은 배, 탁자 위 다기",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "جزيرة مريحة بطلاء سميك",
-    "tagline": "يرسم العنصر الرئيسي في صورتك جزيرةً صغيرة مشرقة تستقر وسط مساحة واسعة من الأبيض الدافئ.",
+    "name": "ضربات عريضة بألوان ساطعة · غواش كثيف · لوحة يدوية صغيرة",
+    "old_name": "جزيرة مريحة بطلاء سميك",
+    "open": "مهما كانت خلفية الصورة الأصلية داكنة أو ممتلئة باللون، تتراجع في الرسم إلى مساحة واسعة من الأبيض الدافئ. تترك فرشاة عريضة بضع ضربات لونية ساطعة بجانب الموضوع، وتتناثر في الفراغ كلمات صغيرة وخربشات.",
+    "points": [
+      {
+        "title": "جبال ثلجية وأجرام سماوية تنبت من الشعار",
+        "text": "في صورة الشخص الذي يرتدي معطفاً مبطّناً سميكاً ويرفع ذراعيه، كانت عبارة «MOON & MARS» (القمر والمريخ) مجرد نص إعلاني. في الرسم النهائي أُضيف بجانبها قمر وكوكب زحل، ورُسمت خلف الشخص جبال ثلجية بالأخضر والأزرق. يتجاوب القمر والكوكب والجبال مع معنى الشعار، فتبدو العبارة الإعلانية الجامدة طريفة.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "زهرة وردية كبيرة تتجاوز حافة الكوب",
+        "text": "في صورة الماتشا المثلّجة أمام السماء الزرقاء، رُسم جسم الكوب ومكعبات الثلج بانتظام واضح. مع ذلك تلتفّ بضعة خطوط وردية سميكة وحرّة لتشكّل زهرة كبيرة فوقه، وتبرز بتلاتها خارج حافته. تغطي هذه الزهرة واجهة الكوب مباشرة، فتبدو صورة المشروب المرتّبة وكأن شخصاً خربش فوقها بعفوية.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "لا تأخذ متوسط ألوان الصورة الأصلية. اختر أولاً لوناً أو لونين من أكثر الألوان سطوعاً، وارفع سطوعهما، ثم وزّعهما في ضربات عريضة فوق خلفية بيضاء دافئة، وأضف لمسة صغيرة من الأصفر الفاتح الدافئ أو الوردي الخوخي. وفي النهاية رتّب كلمات صغيرة بخط يشبه الآلة الكاتبة على محور مائل، لتبدو حتى الصور الداكنة مشرقة وصافية.",
+    "trick_prompt": "رسم توضيحي بالغواش الكثيف والباستيل على خلفية بيضاء دافئة. استخرج فقط الألوان الساطعة من الصورة الأصلية وارفع سطوعها. ارسم الخلفية بضربات عريضة باستخدام فرشاة شبه جافة، وبدرجتَي أزرق السماء الصافي والأخضر الربيعي الفاتح، مع لمسات صغيرة بالأصفر الفاتح الدافئ والوردي الخوخي، ورتّب في الفراغ عبارات قصيرة بزاوية مائلة وبخط يشبه الآلة الكاتبة مع خربشات صغيرة.",
+    "when": "الصور ذات الظلال السوداء الثقيلة، أو التي تحمل نصوصاً إعلانية حادّة: مثل كوب مشروب مثلّج، أو صورة بورتريه بالأبيض والأسود، أو سترة للأنشطة الخارجية.",
+    "tagline": "يرسم موضوع الصورة على هيئة جزيرة صغيرة مشرقة تستقر في مساحة واسعة من الأبيض الدافئ.",
     "look": "يُصغَّر العنصر إلى حجم صغير أو متوسط ويستقر كجزيرة في مساحة واسعة من الأبيض الدافئ المشرق، مع بقاء هويته ووضعيته واضحتين. تُحدَّد معالمه بخطوط واضحة فيها أثر اليد قليلاً، ويُملأ بمساحات مشرقة من الغواش والألوان المائية والباستيل مع قليل من ضربات تشبه الألوان الزيتية، فيها حبيبات خفيفة ورذاذ وطبقات لونية. لا يحيط به إلا بضع نقاط لونية أو شبكة رفيعة أو هالة ناعمة أو علامات هندسية صغيرة. الألوان هي أكثر ألوان الصورة إشراقاً، مرفوعة إلى أزرق السماء وفيروزي البحيرة والأخضر الطري والأصفر الدافئ والمرجاني والخوخي، ويرافقها عنوان قصير وسطر أو سطران من ملاحظات صغيرة أو رقم بحرف رفيع يشبه الآلة الكاتبة مع انحرافات طباعية خفيفة.",
-    "traits": ["خط محيطي يدوي", "ألوان سميكة وشفافة مشرقة", "عنصر مصغّر", "ألوان حيّة", "فراغ أبيض دافئ", "حرف تحريري كالآلة الكاتبة"],
+    "traits": ["خطوط خارجية مرسومة يدوياً", "تلوين سميك بألوان ساطعة أو كتل لونية شبه شفافة", "موضوع مصغّر", "انتقاء ألوان حيوية", "فراغ أبيض دافئ", "خط تحريري بطابع الآلة الكاتبة"],
     "good": [
       "عنصر واحد قائم بذاته: بيت صغير، جرو، سيارة كلاسيكية، نبتة في أصيص",
       "مجموعة متقاربة من العناصر المترابطة: طفل على أرجوحة، منارة وقارب، طقم شاي على طاولة",

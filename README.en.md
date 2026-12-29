@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 070｜Impasto Cozy Island
+# XXD Panel 070｜Bright Wide Strokes · Gouache Impasto · Handmade Art Card
 
 **Paints the subject of your photo as a small, bright island resting in a wide field of warm white.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+No matter how dark or crowded the original background is, it gives way to a wide field of warm white in the finished piece. A few bright, wide strokes sweep beside the subject, with small text and doodles scattered in the open space.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="The slogan grows snowy peaks, a moon, and Saturn"><br><strong>The slogan grows snowy peaks, a moon, and Saturn</strong><br>In the shot of the person in a thick padded jacket with both arms raised, “MOON &amp; MARS” starts out as plain ad copy. In the finished piece, a moon and Saturn appear beside the lettering, and green-and-blue snowy mountains rise behind the figure. The moon, Saturn, and peaks chime in with the slogan, turning cold, hard ad copy into something playful.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="A big pink flower loops past the rim"><br><strong>A big pink flower loops past the rim</strong><br>In the iced matcha shot against the blue sky, the cup and ice cubes are drawn neatly. Right over the cup, a few thick, loose pink lines loop into a big flower, with the top petals shooting past the rim. Putting the flower straight across the front of the cup makes the tidy drink shot feel casually doodled over.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Do not average the original photo's colours. Pick out the brightest hue or two, lift their brightness, and sweep them across a white ground in wide strokes, using pale yellow or peach pink for small accents. Finish with small typewriter text set at an angle, and even a dark photo turns sunny.
+
+Copy this line:
+
+> Gouache impasto and pastel illustration on a warm-white ground, taking only the brightest colours from the source photo and lifting their brightness, wide dry-brush strokes of sky blue and fresh green in the background, small pale yellow and peach pink accents, and a short angled typewriter phrase with doodles in the empty space.
+
+**When to use it:** Photos with heavy shadows or stark ad copy: an iced drink, a black-and-white portrait, or an outdoor jacket.
+
+**Formerly:** Impasto Cozy Island<br>**Keywords:** Hand-drawn outline · Bright opaque and translucent colour · Miniature subject · Lively colour · Warm-white space · Typewriter editorial type
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 070 prompt.
 
-- **What it looks like:** The subject is shrunk to a small or medium size and sits like an island in a broad field of bright warm white, with its identity and pose still clear. It is outlined in clean but slightly handmade lines and filled with bright patches of gouache, watercolour and pastel mixed with a little oil-like brushwork, with light grain, speckle and layered colour. Around it there are only a few colour dots, a fine grid, a soft halo or tiny geometric marks. Colours are the brightest in the photo, lifted into sky blue, lake teal, fresh green, warm yellow, coral and peach, and a short title comes with a line or two of tiny notes or a number in thin, slightly misprinted typewriter-style type.
-- **Keywords:** Hand-drawn outline · Bright opaque and translucent colour · Miniature subject · Lively colour · Warm-white space · Typewriter editorial type
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

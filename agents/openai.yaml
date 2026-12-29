@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-070"
   short_description: "亮彩宽刷痕·水粉厚涂·手工小画片：把照片里的主体画成暖白留白中一座明亮的小岛，配打字机式小字"
-  default_prompt: "Use $xxd-panel-070 to turn my photo into Impasto Cozy Island artwork."
+  default_prompt: "Use $xxd-panel-070 to turn my photo into Bright Wide Strokes artwork."
 
 policy:
   allow_implicit_invocation: true
